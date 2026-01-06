@@ -1,0 +1,5 @@
+.env
+.venv/
+products.db
+__pycache__/
+*.DS_Store
